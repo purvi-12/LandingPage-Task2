@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WellthUp - Premium Health Supplements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="site-nav">
+            <div class="logo">
+                <!-- <img src="assets/wellthup-logo.png" alt="WellthUp Logo" class="logo-image"> -->
+                <a href="#home" class="logo">
+                    <img src="assets/wellthup-logo.png" alt="WellthUp Logo" class="logo-image">
+                </a>
+            </div>
+
+            <!-- 👇 checkbox goes BEFORE hamburger and nav-links -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+
+            <!-- hamburger icon -->
+            <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- nav menu -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#features">Why Us</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Your Partner in <span class="hero-highlight">Health & Wellness</span></h1>
+                <p>Premium supplements backed by science, crafted for your wellness journey. Transform your health with
+                    WellthUp's innovative solutions and personalized care.</p>
+                <div class="cta-buttons">
+                    <a href="#products" class="btn-primary">Shop Now</a>
+                    <a href="#features" class="btn-outline">Learn More</a>
+                </div>
+                <div class="trust-badges">
+                    <div class="badge">
+                        <span class="badge-icon">✓</span>
+                        <span>Lab Tested</span>
+                    </div>
+                    <div class="badge">
+                        <span class="badge-icon">🌱</span>
+                        <span>100% Natural</span>
+                    </div>
+                    <div class="badge">
+                        <span class="badge-icon">🚚</span>
+                        <span>Free Shipping</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Discover our premium range of health supplements</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <span class="product-badge">Best Seller</span>
+                    <div>
+                        <img src="assets/whey-protein.jpg" alt="Premium Whey Protein" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Protein</div>
+                        <h3>Premium Whey Protein</h3>
+                        <p>High-quality whey protein isolate with 25g protein per serving for muscle growth and
+                            recovery.</p>
+                        <ul class="product-features">
+                            <li>25g Protein per serving</li>
+                            <li>Fast absorption</li>
+                            <li>Multiple flavors</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div>
+                                <span class="price-old">$59.99</span>
+                                <span class="price">$49.99</span>
+                            </div>
+                            <button class="buy-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <span class="product-badge special">New</span>
+                    <div class="product-image">
+                        <img src="assets/vitaminD-capsules.jpg" alt="vitaminD-capsules" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Energy</div>
+                        <h3>Vitamin D Capsules</h3>
+                        <p>Essential formula with Vitamin D for optimal bone density, strong muscles, and robust dental
+                            health, ensuring sustained well-being.</p>
+                        <ul class="product-features">
+                            <li>Supports bone health</li>
+                            <li>Boosts immune function</li>
+                            <li>Easy-to-swallow capsules</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div>
+                                <span class="price">$34.99</span>
+                            </div>
+                            <button class="buy-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-image">
+                        <img src="assets/mental-focus.jpg" alt="Mental Focus Pro" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cognitive</div>
+                        <h3>Mental Focus Pro</h3>
+                        <p>Advanced nootropic blend to enhance focus, memory, and cognitive performance.</p>
+                        <ul class="product-features">
+                            <li>Improved concentration</li>
+                            <li>Better memory recall</li>
+                            <li>Stress reduction</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div>
+                                <span class="price">$39.99</span>
+                            </div>
+                            <button class="buy-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="section-header">
+                <h2>Why Choose WellthUp?</h2>
+                <p>Committed to your health and wellness journey</p>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🔬</div>
+                    <h3>Science-Backed</h3>
+                    <p>Every formula is developed using the latest research and clinical studies for optimal
+                        effectiveness.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Third-Party Tested</h3>
+                    <p>All products undergo rigorous independent testing to ensure purity, potency, and quality
+                        standards.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Natural Ingredients</h3>
+                    <p>We source premium, natural ingredients without artificial fillers, preservatives, or harmful
+                        additives.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast & Free Shipping</h3>
+                    <p>Free shipping on all orders over $50 with delivery in 3-5 business days nationwide.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">💯</div>
+                    <h3>Money-Back Guarantee</h3>
+                    <p>Not satisfied? Get a full refund within 60 days. Your satisfaction is our priority.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">👨‍⚕️</div>
+                    <h3>Expert Support</h3>
+                    <p>Our team of health consultants is available to guide you through your wellness journey.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Join thousands of satisfied customers on their wellness journey</p>
+            </div>
+            <div class="testimonial-grid">
+                <article class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <div class="rating">★★★★★</div>
+                    <p>WellthUp's Premium Whey Protein has been incredible! I've seen amazing results in just 8 weeks.
+                        The taste is great and it mixes smoothly. Highly recommended!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <h4>Sarah Martinez</h4>
+                            <p>Fitness Enthusiast</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <div class="rating">★★★★★</div>
+                    <p>These Vitamin D Capsules are a game-changer! My bones feel stronger, and I've noticed an
+                        improvement in my overall well-being. No more worries about my dental health either. Highly
+                        recommend!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JT</div>
+                        <div class="author-info">
+                            <h4>James Thompson</h4>
+                            <p>Business Professional</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <div class="rating">★★★★★</div>
+                    <p>Mental Focus Pro has significantly improved my productivity at work. I can concentrate better and
+                        my memory has improved. Outstanding product quality!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ER</div>
+                        <div class="author-info">
+                            <h4>Emily Roberts</h4>
+                            <p>Software Engineer</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Health?</h2>
+                <p>Get 20% off your first order and start your wellness journey today!</p>
+                <a href="#products" class="btn-outline">Shop All Products</a>
+                <div class="promo-code">Use Code: WELCOME20</div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="newsletter-content">
+                <h3>Stay Updated with WellthUp</h3>
+                <p>Subscribe to our newsletter for exclusive offers, health tips, and product updates</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About WellthUp</h4>
+                <p>Your trusted partner in health and wellness since 2015. We're dedicated to providing premium
+                    supplements that help you achieve your health goals.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#features">Why Us</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Health Consultations</a></li>
+                    <li><a href="#">Wellness Programs</a></li>
+                    <li><a href="#">Nutritional Guidance</a></li>
+                    <li><a href="#">Personal Plans</a></li>
+                    <li><a href="#">Track Your Order</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Information</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>Email: <a href="mailto:info@wellthup.com">info@wellthup.com</a></li>
+                    <li>Phone: +1 (800) 123-4567</li>
+                    <li>Hours: Mon-Fri, 9AM-6PM IST</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 WellthUp. All rights reserved. | <a href="#">Terms of Service</a> | <a href="#">Privacy
+                    Policy</a></p>
+        </div>
+    </footer>
+
+</body>
+<script>
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navToggle.checked = false;
+        });
+    });
+</script>
+
+</html>
